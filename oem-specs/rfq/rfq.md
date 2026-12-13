@@ -50,9 +50,9 @@ Please quote sample pricing, MOQ, and lead time for **2–5 units of each** mode
 
 Our preferred layout is specified below and in the attached specification sheet. It fits a standard 15u number row and a standard full-size case (approx. 445 × 138 mm) with no widening:
 
-- **Number row (13 numeral keys + 2u Backspace = 15u):** `0 1 2 3 4 5 6 7 8 9 υ ε 人` followed by a standard 2u Backspace. All 13 numeral keys in L'Var blue (#0066FF) with white legends; remaining keys standard ANSI colourway.
+- **Number row (13 numeral keys + 2u Backspace = 15u):** `0 1 2 3 4 5 6 7 8 9 υ ε 人` followed by a standard 2u Backspace. All 13 numeral keys in L'Var mustard (#D9A404) with dark legends; remaining keys standard ANSI colourway.
 - **Shifted legends on the number row, exactly as drawn:** Shift+0 = `` ` ``, Shift+1–9 = `! @ # $ % ^ & * (`, Shift+υ = `)`, Shift+ε = `-`, Shift+人 = `=`. Do not move any of these to an Fn layer.
-- **Integrated numpad (21 keys, 6 rows), exactly as drawn:** row 1 `Num Lock / * =`; row 2 `υ ε 人 -`; rows 3–4 `7 8 9` / `4 5 6` with a 2u-tall `+` spanning rows 3–4; rows 5–6 `1 2 3` / 2u `0` and `.` (Del) with a 2u-tall `Enter` spanning rows 5–6. All standard operators (`/ * = - + Enter`) are retained as primary keys in the positions shown — do not move any of them to an Fn layer. All numpad digit keys (0–9, υ, ε, 人) in the same L'Var blue.
+- **Integrated numpad (21 keys, 6 rows), exactly as drawn:** row 1 `Num Lock / * =`; row 2 `υ ε 人 -`; rows 3–4 `7 8 9` / `4 5 6` with a 2u-tall `+` spanning rows 3–4; rows 5–6 `1 2 3` / 2u `0` and `.` (Del) with a 2u-tall `Enter` spanning rows 5–6. All standard operators (`/ * = - + Enter`) are retained as primary keys in the positions shown — do not move any of them to an Fn layer. All numpad digit keys (0–9, υ, ε, 人) in the same L'Var mustard.
 - **Bottom row, as drawn:** `Ctrl`, blank/Win, `Alt`, Space, `Alt`, `Fn`, `~`, `Ctrl`. Please confirm the HID usage of the `~` key and the blank/Win key.
 - Standard legends elsewhere, spelled correctly: Print Screen, Scroll Lock, Pause.
 - Hot-swap MX switches; please quote a low-profile variant (Choc or Gateron Low-Profile) as a **separate** model/PCB, stating stem and socket type, as keycap compatibility differs — we do not expect one PCB to accept both switch families.
@@ -67,7 +67,7 @@ Our preferred layout is specified below and in the attached specification sheet.
 
 ### Custom keycaps (prototypes)
 
-- PBT, XDA or DSA uniform profile preferred, with υ, ε, 人 legends from our vector artwork (.svg/.ai). Note υ is Greek small letter upsilon (U+03C5), **not** Latin u/U — please print from our vector file, not from a font substitution. The 26 blue numeral keys (13 number-row + 13 numpad digit keys) carry **white legends on #0066FF blue**, so standard dye-sublimation will not work for those; please quote reverse dye-sublimation, double-shot, or UV printing for the blue keys and state which process, its durability, and its MOQ.
+- PBT, XDA or DSA uniform profile preferred, with υ, ε, 人 legends from our vector artwork (.svg/.ai). Note υ is Greek small letter upsilon (U+03C5), **not** Latin u/U — please print from our vector file, not from a font substitution. The 26 blue numeral keys (13 number-row + 13 numpad digit keys) carry **dark legends on #D9A404 blue**, so standard dye-sublimation will not work for those; please quote reverse dye-sublimation, double-shot, or UV printing for the blue keys and state which process, its durability, and its MOQ.
 - Please confirm: minimum order per legend, sample fee, lead time, and whether you will send a digital proof and a photo of the first printed samples for approval before the full sample run.
 - Low-profile keycaps quoted separately, with stem compatibility stated.
 

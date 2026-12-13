@@ -6,7 +6,7 @@
 <title>L'Var Base-10 — Your keyboard is missing three digits</title>
 <meta name="description" content="Every base is Base-10 inside its own system. L'Var counts 0–9, υ Nort, ε Atan, 人 Awn, then carries to 10. An open L'Var keyboard standard anyone can build, clone and sell. Free drivers for Windows, macOS and Linux.">
 <style>
-  :root { --blue:#0066FF; --ink:#e8ecf4; --muted:#9aa5b8; --bg:#0d1017; --card:#161b26; }
+  :root { --blue:#D9A404; --ink:#e8ecf4; --muted:#9aa5b8; --bg:#0d1017; --card:#161b26; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
   main { max-width:880px; margin:0 auto; padding:56px 20px 64px; }
@@ -14,16 +14,16 @@
   .lede { font-size:1.25rem; line-height:1.5; margin:0 0 8px; }
   .slogan { font-size:1.1rem; color:var(--muted); font-style:italic; margin:0 0 30px; }
   .digits { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
-  .digit { background:var(--blue); color:#fff; font-weight:700; font-size:1.4rem; width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:10px; box-shadow:0 2px 0 rgba(0,0,0,.18); }
+  .digit { background:var(--blue); color:#1a1405; font-weight:700; font-size:1.4rem; width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:10px; box-shadow:0 2px 0 rgba(0,0,0,.18); }
   .digit.carry { width:auto; padding:0 18px; background:#232936; }
   .names { color:var(--muted); margin:0 0 14px; font-size:1.05rem; }
   .names strong { color:var(--ink); }
   .count { font-size:1.15rem; line-height:1.6; margin:0 0 36px; }
   section { background:var(--card); border:1px solid #262e40; border-radius:14px; padding:26px; margin:0 0 18px; }
-  section.wave { background:#0a1a38; color:#f2f5fa; border-color:#1d3a73; }
+  section.wave { background:#241b05; color:#f2f5fa; border-color:#57440d; }
   section.wave p, section.wave li { color:#d7dee9; }
   section.wave strong { color:#fff; }
-  section.wave a { color:#7db1ff; }
+  section.wave a { color:#e3b93c; }
   h2 { margin:0 0 12px; font-size:1.4rem; letter-spacing:-.01em; }
   h3 { margin:20px 0 6px; font-size:1.05rem; }
   p, li { line-height:1.6; font-size:1.02rem; }
@@ -35,11 +35,11 @@
   .downloads span { color:var(--muted); font-size:.92rem; }
   .steps { counter-reset:step; list-style:none; padding:0; }
   .steps li { counter-increment:step; margin:0 0 14px; padding-left:46px; position:relative; }
-  .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#1a1405; font-weight:700; display:flex; align-items:center; justify-content:center; }
   code { background:#232936; padding:1px 6px; border-radius:5px; font-size:.95em; }
   .wave code { background:#232936; color:#fff; }
   footer { color:var(--muted); font-size:.92rem; margin-top:32px; line-height:1.6; }
-  a { color:#7db1ff; }
+  a { color:#e3b93c; }
 </style>
 </head>
 <body>
@@ -57,7 +57,7 @@
     <h2>Why would anyone count in L'Var?</h2>
     <p>Because L'Var is a whole system, not a party trick. It has its own calendar — months counted in L'Var, five-day weeks, days counted in twenty L'Var hours — its own clock, its own measures, and its own numbers to write them all in. The calendar crossed over on 13 December 2026: from that midnight in Mulgrave, Melbourne, L'Var time and ordinary time run side by side, diverging a little more every day. People are already living on it, building apps on it, and publishing in it.</p>
     <p>And every one of those people hits the same wall you just hit: <strong>there is no υ key.</strong> No ε. No 人. Writing L'Var numbers on an ordinary keyboard means copy-pasting glyphs like it's 1997. This standard fixes that — one layout, one encoding, every board interchangeable, so a L'Var keyboard from any maker just works.</p>
-    <p>The digits are real digits, too. They sit in the number row where digits belong, in L'Var blue, with their shifted symbols intact: Shift+0 = <code>`</code>, Shift+υ = <code>)</code>, Shift+ε = <code>-</code>, Shift+人 = <code>=</code>, and <code>~</code> moved to the bottom row next to Fn. The numpad gets the same treatment — a proper six-row pad with υ ε 人 in row two and every operator on its own key. Nothing hides on a function layer. Digits are not function keys.</p>
+    <p>The digits are real digits, too. They sit in the number row where digits belong, in L'Var mustard, with their shifted symbols intact: Shift+0 = <code>`</code>, Shift+υ = <code>)</code>, Shift+ε = <code>-</code>, Shift+人 = <code>=</code>, and <code>~</code> moved to the bottom row next to Fn. The numpad gets the same treatment — a proper six-row pad with υ ε 人 in row two and every operator on its own key. Nothing hides on a function layer. Digits are not function keys.</p>
   </section>
 
   <section class="wave">

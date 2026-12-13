@@ -36,8 +36,8 @@ Ten, written `10`.
 ## 2. The layout
 
 - **Unified number row (13 numeral keys + 2u Backspace = 15u):**
-  `0 1 2 3 4 5 6 7 8 9 υ ε 人`, all numeral keys in L'Var blue (`#0066FF`)
-  with white legends. Shifted legends: Shift+0 = `` ` ``,
+  `0 1 2 3 4 5 6 7 8 9 υ ε 人`, all numeral keys in L'Var mustard (`#D9A404`)
+  with dark legends. Shifted legends: Shift+0 = `` ` ``,
   Shift+1–9 = `! @ # $ % ^ & * (`, Shift+υ = `)`, Shift+ε = `-`,
   Shift+人 = `=`. The `~` key is relocated to the bottom row, next to Fn.
 - **6-row numpad (21 keys):** row 1 `Num Lock / * =`; row 2 `υ ε 人 -`;
