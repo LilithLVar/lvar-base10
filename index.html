@@ -6,7 +6,7 @@
 <title>L'Var Base-10 — Your keyboard is missing three digits</title>
 <meta name="description" content="Every base is Base-10 inside its own system. L'Var counts 0–9, υ Nort, ε Atan, 人 Awn, then carries to 10. An open 13-digit keyboard standard anyone can build, clone and sell. Free drivers for Windows, macOS and Linux.">
 <style>
-  :root { --blue:#0066FF; --ink:#10131a; --muted:#5a6272; --bg:#f7f9fc; --card:#fff; }
+  :root { --blue:#0066FF; --ink:#e8ecf4; --muted:#9aa5b8; --bg:#0d1017; --card:#161b26; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
   main { max-width:880px; margin:0 auto; padding:56px 20px 64px; }
@@ -15,12 +15,12 @@
   .slogan { font-size:1.1rem; color:var(--muted); font-style:italic; margin:0 0 30px; }
   .digits { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
   .digit { background:var(--blue); color:#fff; font-weight:700; font-size:1.4rem; width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:10px; box-shadow:0 2px 0 rgba(0,0,0,.18); }
-  .digit.carry { width:auto; padding:0 18px; background:var(--ink); }
+  .digit.carry { width:auto; padding:0 18px; background:#232936; }
   .names { color:var(--muted); margin:0 0 14px; font-size:1.05rem; }
   .names strong { color:var(--ink); }
   .count { font-size:1.15rem; line-height:1.6; margin:0 0 36px; }
-  section { background:var(--card); border:1px solid #e3e8f0; border-radius:14px; padding:26px; margin:0 0 18px; }
-  section.wave { background:var(--ink); color:#f2f5fa; border-color:var(--ink); }
+  section { background:var(--card); border:1px solid #262e40; border-radius:14px; padding:26px; margin:0 0 18px; }
+  section.wave { background:#0a1a38; color:#f2f5fa; border-color:#1d3a73; }
   section.wave p, section.wave li { color:#d7dee9; }
   section.wave strong { color:#fff; }
   section.wave a { color:#7db1ff; }
@@ -29,17 +29,17 @@
   p, li { line-height:1.6; font-size:1.02rem; }
   ul { padding-left:22px; }
   .downloads { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:16px 0; }
-  .downloads a { display:block; padding:16px; border:1px solid #d7e0ee; border-radius:12px; text-decoration:none; color:var(--ink); background:#fbfcfe; }
+  .downloads a { display:block; padding:16px; border:1px solid #2b3550; border-radius:12px; text-decoration:none; color:var(--ink); background:#1b2231; }
   .downloads a:hover { border-color:var(--blue); }
   .downloads strong { display:block; font-size:1.05rem; margin-bottom:4px; }
   .downloads span { color:var(--muted); font-size:.92rem; }
   .steps { counter-reset:step; list-style:none; padding:0; }
   .steps li { counter-increment:step; margin:0 0 14px; padding-left:46px; position:relative; }
   .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
-  code { background:#eef2f8; padding:1px 6px; border-radius:5px; font-size:.95em; }
+  code { background:#232936; padding:1px 6px; border-radius:5px; font-size:.95em; }
   .wave code { background:#232936; color:#fff; }
   footer { color:var(--muted); font-size:.92rem; margin-top:32px; line-height:1.6; }
-  a { color:var(--blue); }
+  a { color:#7db1ff; }
 </style>
 </head>
 <body>
