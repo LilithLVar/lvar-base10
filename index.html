@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Var Base-10 — 0–9, υ, ε, 人 → 10</title>
+<meta name="description" content="Every base is Base-10 inside its own system. The open 13-digit keyboard standard: υ Nort, ε Atan, 人 Awn. Free drivers for Windows, macOS and Linux.">
+<style>
+  :root { --blue:#0066FF; --ink:#10131a; --muted:#5a6272; --bg:#f7f9fc; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:clamp(2rem,6vw,3.2rem); margin:0 0 8px; letter-spacing:-.02em; }
+  .slogan { font-size:1.15rem; color:var(--muted); font-style:italic; margin:0 0 28px; }
+  .digits { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .digit { background:var(--blue); color:#fff; font-weight:700; font-size:1.4rem; width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:10px; box-shadow:0 2px 0 rgba(0,0,0,.18); }
+  .digit.carry { width:auto; padding:0 18px; background:var(--ink); }
+  .names { color:var(--muted); margin:0 0 36px; }
+  .names strong { color:var(--ink); }
+  section { background:var(--card); border:1px solid #e3e8f0; border-radius:14px; padding:24px; margin:0 0 18px; }
+  h2 { margin:0 0 12px; font-size:1.3rem; }
+  p, li { line-height:1.55; }
+  .downloads { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .downloads a { display:block; padding:16px; border:1px solid #d7e0ee; border-radius:12px; text-decoration:none; color:var(--ink); background:#fbfcfe; }
+  .downloads a:hover { border-color:var(--blue); }
+  .downloads strong { display:block; font-size:1.05rem; margin-bottom:4px; }
+  .downloads span { color:var(--muted); font-size:.92rem; }
+  code { background:#eef2f8; padding:1px 6px; border-radius:5px; font-size:.95em; }
+  footer { color:var(--muted); font-size:.92rem; margin-top:32px; line-height:1.6; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<main>
+  <h1>L'Var Base-10</h1>
+  <p class="slogan">"Every base is Base-10 inside its own system."</p>
+  <div class="digits">
+    <span class="digit">0</span><span class="digit">1</span><span class="digit">2</span><span class="digit">3</span><span class="digit">4</span><span class="digit">5</span><span class="digit">6</span><span class="digit">7</span><span class="digit">8</span><span class="digit">9</span><span class="digit">υ</span><span class="digit">ε</span><span class="digit">人</span><span class="digit carry">→ 10</span>
+  </div>
+  <p class="names"><strong>υ is Nort.</strong> <strong>ε is Atan.</strong> <strong>人 is Awn.</strong>
+  Thirteen single-glyph digits, then the carry to Ten — written <code>10</code>, as in every positional system.</p>
+  <section>
+    <h2>Activate your υ, ε, 人 keys</h2>
+    <p>Connect your keyboard (USB-C, 2.4GHz receiver, or Bluetooth), then install the free driver for your system. The reference drivers below implement <strong>Encoding L</strong>; read the notes at the top of each file before installing.</p>
+    <div class="downloads">
+      <a href="drivers/windows/lvar_base10_driver.ahk"><strong>Windows</strong><span>AutoHotkey v2 reference driver</span></a>
+      <a href="drivers/macos/lvar_base10_karabiner.json"><strong>macOS</strong><span>Karabiner-Elements rule</span></a>
+      <a href="drivers/linux/lvar_base10.conf"><strong>Linux</strong><span>keyd configuration</span></a>
+      <a href="https://github.com/LilithLVar/lvar-base10"><strong>Full specification</strong><span>Layout, encodings, keymaps, OEM specs</span></a>
+    </div>
+    <p>Shifted symbols: Shift+0 = <code>`</code> · Shift+υ = <code>)</code> · Shift+ε = <code>-</code> · Shift+人 = <code>=</code>. The <code>~</code> key lives on the bottom row, next to Fn.</p>
+  </section>
+  <section>
+    <h2>An open standard — build it, clone it, sell it</h2>
+    <p>The L'Var Base-10 layout, keymap, specification, and drivers are released under the <a href="LICENSE">MIT licence</a>. Manufacture boards royalty-free and flood the market: every keyboard with υ ε 人 on it propagates L'Var. The conditions are interoperability ones — keep the encoding exact (digits are not function keys), include the driver card in the box, retain the licence notice, and don't brand your product as L'Var. The name stays with L'Var.</p>
+  </section>
+  <footer>
+    L'Var Base-10 is a project of the L'Var Institute for Coherence Dynamics (LICD).<br>
+    Specification and source: <a href="https://github.com/LilithLVar/lvar-base10">github.com/LilithLVar/lvar-base10</a>
+  </footer>
+</main>
+</body>
+</html>
