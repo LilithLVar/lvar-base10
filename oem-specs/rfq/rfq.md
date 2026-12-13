@@ -1,8 +1,8 @@
-# RFQ: Custom Base-13 Mechanical & Membrane Keyboards / Numpads (Prototype to Bulk OEM)
+# RFQ: Custom L'Var Base-10 Mechanical & Membrane Keyboards / Numpads (Prototype to Bulk OEM)
 
 Hello,
 
-We are developing a commercial hardware line featuring a custom Base-13 numeric layout, adding three extra digit keys — **υ (Nort), ε (Atan), and 人 (Awn)** — alongside our in-house software driver, which maps those keys to the correct Unicode characters (U+03C5, U+03B5, U+4EBA).
+We are developing a commercial hardware line featuring a custom L'Var numeric layout, adding three extra digit keys — **υ (Nort), ε (Atan), and 人 (Awn)** — alongside our in-house software driver, which maps those keys to the correct Unicode characters (U+03C5, U+03B5, U+4EBA).
 
 We are looking for an OEM manufacturing partner for functional prototypes first, followed by bulk production once market validation is complete.
 
@@ -46,13 +46,13 @@ If you offer tri-mode *and* QMK/VIA together, please explain the architecture (e
 
 Please quote sample pricing, MOQ, and lead time for **2–5 units of each** model you can supply.
 
-### Model A — Full-size mechanical keyboard (108-key ANSI, unified Base-13 number line)
+### Model A — Full-size mechanical keyboard (108-key ANSI, unified L'Var number line)
 
 Our preferred layout is specified below and in the attached specification sheet. It fits a standard 15u number row and a standard full-size case (approx. 445 × 138 mm) with no widening:
 
-- **Number row (13 numeral keys + 2u Backspace = 15u):** `0 1 2 3 4 5 6 7 8 9 υ ε 人` followed by a standard 2u Backspace. All 13 numeral keys in Base-13 blue (#0066FF) with white legends; remaining keys standard ANSI colourway.
+- **Number row (13 numeral keys + 2u Backspace = 15u):** `0 1 2 3 4 5 6 7 8 9 υ ε 人` followed by a standard 2u Backspace. All 13 numeral keys in L'Var blue (#0066FF) with white legends; remaining keys standard ANSI colourway.
 - **Shifted legends on the number row, exactly as drawn:** Shift+0 = `` ` ``, Shift+1–9 = `! @ # $ % ^ & * (`, Shift+υ = `)`, Shift+ε = `-`, Shift+人 = `=`. Do not move any of these to an Fn layer.
-- **Integrated numpad (21 keys, 6 rows), exactly as drawn:** row 1 `Num Lock / * =`; row 2 `υ ε 人 -`; rows 3–4 `7 8 9` / `4 5 6` with a 2u-tall `+` spanning rows 3–4; rows 5–6 `1 2 3` / 2u `0` and `.` (Del) with a 2u-tall `Enter` spanning rows 5–6. All standard operators (`/ * = - + Enter`) are retained as primary keys in the positions shown — do not move any of them to an Fn layer. All numpad digit keys (0–9, υ, ε, 人) in the same Base-13 blue.
+- **Integrated numpad (21 keys, 6 rows), exactly as drawn:** row 1 `Num Lock / * =`; row 2 `υ ε 人 -`; rows 3–4 `7 8 9` / `4 5 6` with a 2u-tall `+` spanning rows 3–4; rows 5–6 `1 2 3` / 2u `0` and `.` (Del) with a 2u-tall `Enter` spanning rows 5–6. All standard operators (`/ * = - + Enter`) are retained as primary keys in the positions shown — do not move any of them to an Fn layer. All numpad digit keys (0–9, υ, ε, 人) in the same L'Var blue.
 - **Bottom row, as drawn:** `Ctrl`, blank/Win, `Alt`, Space, `Alt`, `Fn`, `~`, `Ctrl`. Please confirm the HID usage of the `~` key and the blank/Win key.
 - Standard legends elsewhere, spelled correctly: Print Screen, Scroll Lock, Pause.
 - Hot-swap MX switches; please quote a low-profile variant (Choc or Gateron Low-Profile) as a **separate** model/PCB, stating stem and socket type, as keycap compatibility differs — we do not expect one PCB to accept both switch families.
@@ -76,7 +76,7 @@ Our preferred layout is specified below and in the attached specification sheet.
 Once prototype testing concludes, we plan to scale. Please provide rough budgetary unit pricing at each tier, with NRE/tooling itemised separately (PCB, plate, case mould, membrane, keycap moulds, firmware work, packaging):
 
 1. **Mechanical and low-profile mechanical:** 100 / 300 / 500 units, pre-flashed with our keymap and custom keycap legends.
-2. **Membrane / scissor-switch:** 1,000 / 3,000 / 5,000 units, same 108-key unified Base-13 layout as Model A, using the Section 1 encodings (state which of Encoding U or L your membrane controller can support) over USB-C and 2.4 GHz. Please state honestly the MOQ at which membrane tooling becomes economical.
+2. **Membrane / scissor-switch:** 1,000 / 3,000 / 5,000 units, same 108-key unified L'Var layout as Model A, using the Section 1 encodings (state which of Encoding U or L your membrane controller can support) over USB-C and 2.4 GHz. Please state honestly the MOQ at which membrane tooling becomes economical.
 
 ## 5. Compliance, quality, and commercial terms
 
