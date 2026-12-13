@@ -1,39 +1,43 @@
-# OEM Print Template - L'Var Base-10 Retail Box Insert Card (Front & Back)
+# L'Var Base-10 Retail Box Insert Card — Print Copy
 
 ### PRINT SPECIFICATIONS
-* **Dimensions:** 100mm x 140mm (A6 Postcard Size) - Double-Sided
-* **Paper Stock:** 300gsm Art Paper / Matte Cardstock
-* **Note to Factory:** Print and place 1 card on top of the keyboard inside every individual retail box.
+* **Dimensions:** 105mm × 148mm (A6) — double-sided
+* **Paper stock:** 300gsm matte cardstock
+* **Note to factory:** print and place 1 card on top of the keyboard inside
+  every individual retail box, including boards you sell yourselves.
+* **QR code:** generated from the live driver page URL and test-scanned
+  before print. Do not print a placeholder or decorative QR.
 
 ---
 
 ### [FRONT OF CARD]
 
-**L'VAR BASE-10**  
+**L'VAR BASE-10**
 *"Every base is Base-10 inside its own system."*
 
-`0  1  2  3  4  5  6  7  8  9  υ  ε  人  ->  10`
-(Nort, Atan, Awn)
+`0  1  2  3  4  5  6  7  8  9  υ  ε  人  →  10`
 
-**[ PLACE HIGH-CONTRAST QR CODE HERE ]**  
-**SCAN TO ACTIVATE YOUR Nort, Atan, Awn KEYS**  
-Download the free L'Var Base-10 UTF-8 Driver (Windows / macOS / Linux)  
-**Direct Link:** `https://lvarbase10.org`
+**[ QR CODE — driver page ]**
+**SCAN TO ACTIVATE YOUR υ, ε, 人 KEYS**
+Free L'Var Base-10 driver (Windows / macOS / Linux)
 
 ---
 
 ### [BACK OF CARD]
 
-#### QUICK START GUIDE (30-SECOND SETUP)
-1. **Connect Your Keyboard:** Plug in via USB-C, insert the 2.4GHz wireless receiver, or pair via Bluetooth.
-2. **Install the Free Driver:** Scan the QR code on the front (or visit `https://lvarbase10.org`) and run the lightweight installer for **Windows**, **macOS**, or **Linux**.
-3. **Start Typing:** Your Nort (υ), Atan (ε), and Awn (人) keys on both the top number row and numpad are now active across all apps, browsers, and terminals.
+#### QUICK START
+1. **Connect your keyboard:** USB-C, 2.4GHz receiver, or Bluetooth.
+2. **Install the free driver:** scan the QR code on the front and follow
+   the instructions for Windows, macOS, or Linux.
+3. **Start typing:** υ (Nort), ε (Atan), and 人 (Awn) on both the number
+   row and numpad.
 
-#### L'VAR BASE-10 KEY MAP REFERENCE
-* **Top Number Row:** `0` `1` `2` `3` `4` `5` `6` `7` `8` `9` `υ` `ε` `人`
-* **Shifted Top-Row Symbols:**
-  * `Shift + 0` = `` ` `` *(Backtick)*
-  * `Shift + υ (Nort)` = `)` *(Close Parenthesis)*
-  * `Shift + ε (Atan)` = `-` *(Minus / Hyphen)*
-  * `Shift + 人 (Awn)` = `=` *(Equals)*
-* **Relocated `~` (Tilde):** Located on the bottom row next to `Fn` / right `Ctrl`.
+#### KEY REFERENCE
+* **Number row:** `0 1 2 3 4 5 6 7 8 9 υ ε 人`
+* **Shifted symbols:** Shift+0 = `` ` `` · Shift+υ = `)` · Shift+ε = `-` ·
+  Shift+人 = `=`
+* **Relocated `~`:** bottom row, next to Fn.
+* **Numpad:** `Num Lock / * =` over `υ ε 人 -`, with `+`, `Enter`, `.`
+
+L'Var Base-10 is an open standard (MIT). Specification, drivers, and
+keymaps are free for anyone to build on.

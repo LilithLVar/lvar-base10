@@ -1,99 +1,182 @@
 {
-  "title": "L'Var Base-10 Keyboard Driver (0-9, Nort, Atan, Awn -> 10)",
+  "title": "L'Var Base-10 Keyboard Driver (0-9, υ Nort, ε Atan, 人 Awn -> 10) - Encoding L",
   "rules": [
     {
-      "description": "L'Var Base-10: Map F16-F21 to Nort/Atan/Awn and top-row Shift symbols (`, ), -, =)",
+      "description": "L'Var Base-10 (Encoding L): International1-3 / LANG1-3 to υ, ε, 人; Shift+0 = backtick, Shift+υ/ε/人 = ) - =. NOTE: glyph output uses osascript keystroke (needs Accessibility permission, no key repeat). Applies to all keyboards; add a device condition with your board's vendor/product ID to scope it.",
       "manipulators": [
         {
           "type": "basic",
           "from": {
             "key_code": "0",
-            "modifiers": { "mandatory": ["shift"], "optional": ["caps_lock"] }
-          },
-          "to": [{ "key_code": "grave_accent_and_tilde" }]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "f16",
-            "modifiers": { "mandatory": ["shift"], "optional": ["caps_lock"] }
-          },
-          "to": [{ "key_code": "0", "modifiers": ["left_shift"] }]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "f16",
-            "modifiers": { "optional": ["caps_lock"] }
+            "modifiers": {
+              "mandatory": [
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"υ\"'" }
+            {
+              "key_code": "grave_accent_and_tilde"
+            }
           ]
         },
         {
           "type": "basic",
           "from": {
-            "key_code": "f17",
-            "modifiers": { "mandatory": ["shift"], "optional": ["caps_lock"] }
-          },
-          "to": [{ "key_code": "hyphen" }]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "f17",
-            "modifiers": { "optional": ["caps_lock"] }
+            "key_code": "international1",
+            "modifiers": {
+              "mandatory": [
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"ε\"'" }
+            {
+              "key_code": "0",
+              "modifiers": [
+                "left_shift"
+              ]
+            }
           ]
         },
         {
           "type": "basic",
           "from": {
-            "key_code": "f18",
-            "modifiers": { "mandatory": ["shift"], "optional": ["caps_lock"] }
-          },
-          "to": [{ "key_code": "equal_sign" }]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "f18",
-            "modifiers": { "optional": ["caps_lock"] }
+            "key_code": "international1",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"人\"'" }
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"υ\"'"
+            }
           ]
         },
         {
           "type": "basic",
           "from": {
-            "key_code": "f19",
-            "modifiers": { "optional": ["caps_lock"] }
+            "key_code": "international2",
+            "modifiers": {
+              "mandatory": [
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"υ\"'" }
+            {
+              "key_code": "hyphen"
+            }
           ]
         },
         {
           "type": "basic",
           "from": {
-            "key_code": "f20",
-            "modifiers": { "optional": ["caps_lock"] }
+            "key_code": "international2",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"ε\"'" }
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"ε\"'"
+            }
           ]
         },
         {
           "type": "basic",
           "from": {
-            "key_code": "f21",
-            "modifiers": { "optional": ["caps_lock"] }
+            "key_code": "international3",
+            "modifiers": {
+              "mandatory": [
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
           },
           "to": [
-            { "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"人\"'" }
+            {
+              "key_code": "equal_sign"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "international3",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"人\"'"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "lang1",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"υ\"'"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "lang2",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"ε\"'"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "lang3",
+            "modifiers": {
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"人\"'"
+            }
           ]
         }
       ]
