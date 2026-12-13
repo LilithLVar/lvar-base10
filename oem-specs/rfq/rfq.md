@@ -8,7 +8,7 @@ We are looking for an OEM manufacturing partner for functional prototypes first,
 
 Please quote using your existing open-mold / public-tooling hardware wherever possible, and clearly separate any item that would require new tooling.
 
-**Open standard:** the L'Var layout, keymap, and driver specification are released under the MIT licence. You are explicitly welcome to manufacture, clone, and sell keyboards and numpads using this layout royalty-free, including through your own marketplace stores. What we ask in return is interoperability: keep the Section 1 encoding exactly as specified and include our driver QR card in the box, so every board — ours or yours — works with the same driver. The L'Var name and logo are not licensed; please do not brand your own products as L'Var or imply our endorsement.
+**Open standard:** the L'Var layout, keymap, and driver specification are released under the MIT licence. You are explicitly welcome to manufacture, clone, and sell keyboards and numpads using this layout royalty-free, including through your own marketplace stores. What we ask in return is interoperability: keep the Section 1 encoding exactly as specified and include our driver QR card in the box, so every board — ours or yours — works with the same driver. Leave the L'Var name to L'Var as a brand — do not present your products as made or endorsed by L'Var, and the logo is not licensed — but use L'Var as the noun for the system: "L'Var Base-10 keyboard" is exactly what we want your listing to say.
 
 ---
 
