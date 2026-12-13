@@ -48,11 +48,9 @@ Ten, written `10`.
   and `+` lives on the numpad. This is deliberate; do not "fix" it by
   moving digits or operators to an Fn layer.
 
-Diagrams are in `oem-specs/diagrams/`. Note: the current diagram images
-still show the superseded F16–F21 mapping and a few legend typos
-("Printc", "Sorell Lock", υ drawn as Latin U, F6 mislabelled). The text
-specification in this README and the RFQ govern until the images are
-regenerated.
+Diagrams are in `oem-specs/diagrams/` as SVG (vector source) with PNG
+renders. They are generated programmatically from this specification, so
+their text cannot drift from it.
 
 ## 3. The encoding — digits are not function keys
 
