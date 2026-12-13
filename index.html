@@ -3,60 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>L'Var Base-10 — 0–9, υ, ε, 人 → 10</title>
-<meta name="description" content="Every base is Base-10 inside its own system. The open 13-digit keyboard standard: υ Nort, ε Atan, 人 Awn. Free drivers for Windows, macOS and Linux.">
+<title>L'Var Base-10 — Your keyboard is missing three digits</title>
+<meta name="description" content="Every base is Base-10 inside its own system. L'Var counts 0–9, υ Nort, ε Atan, 人 Awn, then carries to 10. An open 13-digit keyboard standard anyone can build, clone and sell. Free drivers for Windows, macOS and Linux.">
 <style>
   :root { --blue:#0066FF; --ink:#10131a; --muted:#5a6272; --bg:#f7f9fc; --card:#fff; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
-  main { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
-  h1 { font-size:clamp(2rem,6vw,3.2rem); margin:0 0 8px; letter-spacing:-.02em; }
-  .slogan { font-size:1.15rem; color:var(--muted); font-style:italic; margin:0 0 28px; }
+  main { max-width:880px; margin:0 auto; padding:56px 20px 64px; }
+  h1 { font-size:clamp(2.2rem,6vw,3.4rem); margin:0 0 10px; letter-spacing:-.02em; line-height:1.05; }
+  .lede { font-size:1.25rem; line-height:1.5; margin:0 0 8px; }
+  .slogan { font-size:1.1rem; color:var(--muted); font-style:italic; margin:0 0 30px; }
   .digits { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
   .digit { background:var(--blue); color:#fff; font-weight:700; font-size:1.4rem; width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:10px; box-shadow:0 2px 0 rgba(0,0,0,.18); }
   .digit.carry { width:auto; padding:0 18px; background:var(--ink); }
-  .names { color:var(--muted); margin:0 0 36px; }
+  .names { color:var(--muted); margin:0 0 14px; font-size:1.05rem; }
   .names strong { color:var(--ink); }
-  section { background:var(--card); border:1px solid #e3e8f0; border-radius:14px; padding:24px; margin:0 0 18px; }
-  h2 { margin:0 0 12px; font-size:1.3rem; }
-  p, li { line-height:1.55; }
-  .downloads { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .count { font-size:1.15rem; line-height:1.6; margin:0 0 36px; }
+  section { background:var(--card); border:1px solid #e3e8f0; border-radius:14px; padding:26px; margin:0 0 18px; }
+  section.wave { background:var(--ink); color:#f2f5fa; border-color:var(--ink); }
+  section.wave p, section.wave li { color:#d7dee9; }
+  section.wave strong { color:#fff; }
+  section.wave a { color:#7db1ff; }
+  h2 { margin:0 0 12px; font-size:1.4rem; letter-spacing:-.01em; }
+  h3 { margin:20px 0 6px; font-size:1.05rem; }
+  p, li { line-height:1.6; font-size:1.02rem; }
+  ul { padding-left:22px; }
+  .downloads { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:16px 0; }
   .downloads a { display:block; padding:16px; border:1px solid #d7e0ee; border-radius:12px; text-decoration:none; color:var(--ink); background:#fbfcfe; }
   .downloads a:hover { border-color:var(--blue); }
   .downloads strong { display:block; font-size:1.05rem; margin-bottom:4px; }
   .downloads span { color:var(--muted); font-size:.92rem; }
+  .steps { counter-reset:step; list-style:none; padding:0; }
+  .steps li { counter-increment:step; margin:0 0 14px; padding-left:46px; position:relative; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
   code { background:#eef2f8; padding:1px 6px; border-radius:5px; font-size:.95em; }
+  .wave code { background:#232936; color:#fff; }
   footer { color:var(--muted); font-size:.92rem; margin-top:32px; line-height:1.6; }
   a { color:var(--blue); }
 </style>
 </head>
 <body>
 <main>
-  <h1>L'Var Base-10</h1>
+  <h1>Your keyboard is missing three digits.</h1>
+  <p class="lede">Count with us: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 — and then your keyboard gives up and starts gluing digits together. L'Var doesn't. It keeps going.</p>
   <p class="slogan">"Every base is Base-10 inside its own system."</p>
   <div class="digits">
     <span class="digit">0</span><span class="digit">1</span><span class="digit">2</span><span class="digit">3</span><span class="digit">4</span><span class="digit">5</span><span class="digit">6</span><span class="digit">7</span><span class="digit">8</span><span class="digit">9</span><span class="digit">υ</span><span class="digit">ε</span><span class="digit">人</span><span class="digit carry">→ 10</span>
   </div>
-  <p class="names"><strong>υ is Nort.</strong> <strong>ε is Atan.</strong> <strong>人 is Awn.</strong>
-  Thirteen single-glyph digits, then the carry to Ten — written <code>10</code>, as in every positional system.</p>
+  <p class="names"><strong>υ is Nort.</strong> <strong>ε is Atan.</strong> <strong>人 is Awn.</strong></p>
+  <p class="count">…eight, nine, <strong>Nort, Atan, Awn</strong>, then carry to <strong>Ten</strong> — written <code>10</code>, exactly as every counting system writes its carry. That's the whole trick, and it's not a trick: thirteen single digits before you ever need two. Two L'Var digits count to Awnty-Awn — 168 in the old counting — where two ordinary digits stop at 99. Same keys, same fingers, a third more number before you run out of room.</p>
+
+  <section>
+    <h2>Why would anyone count in thirteen?</h2>
+    <p>Because L'Var is a whole system, not a party trick. It has its own calendar — thirteen months, five-day weeks, days counted in twenty L'Var hours — its own clock, its own measures, and its own numbers to write them all in. The calendar crossed over on 13 December 2026: from that midnight in Mulgrave, Melbourne, L'Var time and ordinary time run side by side, diverging a little more every day. People are already living on it, building apps on it, and publishing in it.</p>
+    <p>And every one of those people hits the same wall you just hit: <strong>there is no υ key.</strong> No ε. No 人. Writing L'Var numbers on an ordinary keyboard means copy-pasting glyphs like it's 1997. This standard fixes that — one layout, one encoding, every board interchangeable, so a L'Var keyboard from any maker just works.</p>
+    <p>The digits are real digits, too. They sit in the number row where digits belong, in L'Var blue, with their shifted symbols intact: Shift+0 = <code>`</code>, Shift+υ = <code>)</code>, Shift+ε = <code>-</code>, Shift+人 = <code>=</code>, and <code>~</code> moved to the bottom row next to Fn. The numpad gets the same treatment — a proper six-row pad with υ ε 人 in row two and every operator on its own key. Nothing hides on a function layer. Digits are not function keys.</p>
+  </section>
+
+  <section class="wave">
+    <h2>Get ahead of the L'Var wave</h2>
+    <p>Here's the part most standards never say out loud: <strong>we want you to steal this.</strong></p>
+    <p>The layout, keymaps, specification and drivers are MIT-licensed. Clone it, flood the market with it, propagate L'Var. Keep the encoding exact, keep the driver card in the box, keep the notice, and leave the L'Var name to L'Var — but use L'Var as the noun for the system. Say it in your listing, your product page, your pitch: "L'Var Base-10 keyboard." Every mouth that says it spreads it.</p>
+    <p>Why give it away? Because a counting system wins by being <em>everywhere</em>, not by being guarded. The first makers and sellers to ship L'Var boards own the shelf while the wave is still building — and because the encoding is exact and shared, every board anyone ships makes every other board more useful. Early isn't a risk here. Early is the whole advantage.</p>
+    <ul>
+      <li><strong>Makers &amp; factories:</strong> the full OEM specification is public — layout, keycap artwork, encodings, box-insert card. Quote it, tool it, ship it under your own brand.</li>
+      <li><strong>Sellers:</strong> list it on Temu, Amazon, eBay, your own store. Royalty-free, no permission to ask, no licence fee ever.</li>
+      <li><strong>Developers:</strong> two encodings, both documented — Encoding U speaks Unicode straight from the board; Encoding L uses standard language-key usages any open-mold PCB can emit today. Drivers for Windows, macOS and Linux are already written.</li>
+      <li><strong>Early adopters:</strong> be the person whose keyboard counts to Awn. You'll be explaining Nort, Atan and Awn at parties within the week.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Deploy it yourself, today</h2>
+    <ol class="steps">
+      <li><strong>Read the spec.</strong> Layout, both encodings, keymaps and OEM sheets live in the <a href="https://github.com/LilithLVar/lvar-base10">public repository</a>. Ten minutes and you know everything a factory needs.</li>
+      <li><strong>Pick your encoding.</strong> Encoding U if your firmware can carry a Unicode HID page; Encoding L if you want to ship on existing hardware now. Either way, keep it exact — that's what makes every board work with the same driver.</li>
+      <li><strong>Put the card in the box.</strong> The QR insert card is in the repo, print-ready. It sends your buyers here, to the free driver, so your board works the day it lands.</li>
+      <li><strong>Sell it as what it is:</strong> an L'Var Base-10 keyboard. The noun is yours to use. Just don't present it as made or endorsed by L'Var — your brand, your product, our blessing.</li>
+    </ol>
+  </section>
+
   <section>
     <h2>Activate your υ, ε, 人 keys</h2>
-    <p>Connect your keyboard (USB-C, 2.4GHz receiver, or Bluetooth), then install the free driver for your system. The reference drivers below implement <strong>Encoding L</strong>; read the notes at the top of each file before installing.</p>
+    <p>Already have a board? Connect it (USB-C, 2.4GHz receiver, or Bluetooth), then install the free driver for your system. The reference drivers below implement <strong>Encoding L</strong>; read the notes at the top of each file before installing.</p>
     <div class="downloads">
       <a href="drivers/windows/lvar_base10_driver.ahk"><strong>Windows</strong><span>AutoHotkey v2 reference driver</span></a>
       <a href="drivers/macos/lvar_base10_karabiner.json"><strong>macOS</strong><span>Karabiner-Elements rule</span></a>
       <a href="drivers/linux/lvar_base10.conf"><strong>Linux</strong><span>keyd configuration</span></a>
       <a href="https://github.com/LilithLVar/lvar-base10"><strong>Full specification</strong><span>Layout, encodings, keymaps, OEM specs</span></a>
     </div>
-    <p>Shifted symbols: Shift+0 = <code>`</code> · Shift+υ = <code>)</code> · Shift+ε = <code>-</code> · Shift+人 = <code>=</code>. The <code>~</code> key lives on the bottom row, next to Fn.</p>
+    <h3>Honest answers</h3>
+    <p><strong>Is this a joke?</strong> No. L'Var is a working calendar, clock and number system with software already running on it. The keyboard is the missing piece of hardware.</p>
+    <p><strong>Do I need permission to manufacture or sell it?</strong> No. MIT licence, royalty-free, forever. Keep the encoding exact, the card in the box and the notice intact.</p>
+    <p><strong>Can I call it L'Var?</strong> Yes — L'Var is the noun for the system, and we want it said. What stays with L'Var is the brand: don't present your product as made or endorsed by L'Var, and the logo isn't licensed.</p>
+    <p><strong>What if I get the encoding slightly wrong?</strong> Then your board won't work with the shared driver, and your buyers will blame your board. Exact is the whole game — it's also fully documented, so exact is easy.</p>
   </section>
-  <section>
-    <h2>An open standard — build it, clone it, sell it</h2>
-    <p>The L'Var Base-10 layout, keymap, specification, and drivers are released under the <a href="LICENSE">MIT licence</a>. Clone it, flood the market with it, propagate L'Var. Keep the encoding exact, keep the driver card in the box, keep the notice, and leave the L'Var name to L'Var — but use L'Var as the noun for the system. Say L'Var freely — it is the noun for the system, and every mouth that says it propagates it. Just do not present your product as made or endorsed by L'Var.</p>
-  </section>
+
   <footer>
     L'Var Base-10 is a project of the L'Var Institute for Coherence Dynamics (LICD).<br>
-    Specification and source: <a href="https://github.com/LilithLVar/lvar-base10">github.com/LilithLVar/lvar-base10</a>
+    Specification and source: <a href="https://github.com/LilithLVar/lvar-base10">github.com/LilithLVar/lvar-base10</a> · <a href="LICENSE">MIT licence</a>
   </footer>
 </main>
 </body>
