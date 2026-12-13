@@ -1,0 +1,16 @@
+{
+  "name": "L'Var Base-10 Standalone Numpad (6-Row)",
+  "vendorProductId": "0x00000000",
+  "macros": ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+  "layers": [
+    [
+      "KC_NLCK", "KC_PSLS", "KC_PAST", "KC_PEQL",
+      "KC_F19", "KC_F20", "KC_F21", "KC_PMNS",
+      "KC_P7", "KC_P8", "KC_P9", "KC_PPLS",
+      "KC_P4", "KC_P5", "KC_P6",
+      "KC_P1", "KC_P2", "KC_P3", "KC_PENT",
+      "KC_P0", "KC_PDOT"
+    ]
+  ],
+  "encoders": []
+}
